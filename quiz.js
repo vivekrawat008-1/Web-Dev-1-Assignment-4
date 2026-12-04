@@ -28,4 +28,5 @@ function runQuiz() {
     } else {
       alert(`Wrong! ❌ The correct answer is: ${quizQuestions[i].answer}`);
     }
-  }
+      }}
+      
